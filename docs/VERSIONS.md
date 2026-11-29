@@ -1,5 +1,7 @@
 # 버전별 변경
 
+각 버전의 이유와 결과, 다음 시도로 넘어간 과정은 [버전별 개선 과정 보고서](DEVELOPMENT_STORY.md)에서 볼 수 있다. [전체 결과 비교표](VERSION_RESULTS.md)와 함께 읽는다.
+
 | 버전 | 코드에서 바꾼 동작 |
 |---|---|
 | [v1](../versions/v1/) | newidle hotness 시간 2배 확대 |
